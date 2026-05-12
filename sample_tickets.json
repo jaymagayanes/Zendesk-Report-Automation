@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "subject": "Cannot log in to student portal",
+    "status": "open",
+    "priority": "high",
+    "created_at": "2026-05-10T08:00:00Z",
+    "updated_at": "2026-05-10T08:00:00Z"
+  },
+  {
+    "id": 2,
+    "subject": "Invoice not received after payment",
+    "status": "solved",
+    "priority": "normal",
+    "created_at": "2026-05-08T09:30:00Z",
+    "updated_at": "2026-05-09T11:00:00Z"
+  },
+  {
+    "id": 3,
+    "subject": "API integration returning 401 errors",
+    "status": "pending",
+    "priority": "urgent",
+    "created_at": "2026-05-11T14:00:00Z",
+    "updated_at": "2026-05-11T14:00:00Z"
+  },
+  {
+    "id": 4,
+    "subject": "Password reset email not arriving",
+    "status": "solved",
+    "priority": "normal",
+    "created_at": "2026-05-07T10:00:00Z",
+    "updated_at": "2026-05-07T12:30:00Z"
+  },
+  {
+    "id": 5,
+    "subject": "School registration form not submitting",
+    "status": "open",
+    "priority": "high",
+    "created_at": "2026-05-12T08:45:00Z",
+    "updated_at": "2026-05-12T08:45:00Z"
+  },
+  {
+    "id": 6,
+    "subject": "Duplicate charge on account",
+    "status": "solved",
+    "priority": "urgent",
+    "created_at": "2026-05-06T07:00:00Z",
+    "updated_at": "2026-05-06T10:00:00Z"
+  },
+  {
+    "id": 7,
+    "subject": "Feature request: bulk export",
+    "status": "open",
+    "priority": "low",
+    "created_at": "2026-05-13T09:00:00Z",
+    "updated_at": "2026-05-13T09:00:00Z"
+  },
+  {
+    "id": 8,
+    "subject": "Webhook not triggering on ticket update",
+    "status": "pending",
+    "priority": "high",
+    "created_at": "2026-05-11T16:00:00Z",
+    "updated_at": "2026-05-12T09:00:00Z"
+  },
+  {
+    "id": 9,
+    "subject": "Report data showing incorrect date range",
+    "status": "solved",
+    "priority": "normal",
+    "created_at": "2026-05-09T13:00:00Z",
+    "updated_at": "2026-05-10T14:00:00Z"
+  },
+  {
+    "id": 10,
+    "subject": "SSO login failing for new users",
+    "status": "open",
+    "priority": "urgent",
+    "created_at": "2026-05-13T07:30:00Z",
+    "updated_at": "2026-05-13T07:30:00Z"
+  }
+]

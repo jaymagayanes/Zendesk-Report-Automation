@@ -1,0 +1,8 @@
+dimension,value,count
+Status,open,4
+Status,solved,4
+Status,pending,2
+Priority,high,3
+Priority,normal,3
+Priority,urgent,3
+Priority,low,1
